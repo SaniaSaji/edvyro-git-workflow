@@ -1,23 +1,26 @@
+## Git Branching and Pull Request Workflow
 
-## Git Workflow
+This section explains how feature branches and pull requests are used to manage project changes.
 
-This repository follows a feature-branch workflow.
+### Branching Strategy
 
-1. Create a feature branch from main.
-2. Make changes within the feature branch.
-3. Commit changes with meaningful messages.
-4. Open a pull request to main.
-5. Review the changes before merging.
-6. Merge the approved pull request.
+Feature branches allow developers to work on separate updates without directly modifying the main branch.
 
-## Branching Strategy
+### Branches Created
 
-- main: Contains the stable project version.
-- feature branches: Used to develop individual features.
+- `feature/update-readme` – Updated the project introduction and objectives.
+- `feature2` – Added additional project information.
+- `feature/add-documentation` – Added documentation about the Git branching and pull request workflow.
 
-## Contribution Guidelines
+### Pull Request Process
 
-- Use descriptive branch names.
-- Write meaningful commit messages.
-- Keep pull requests focused.
-- Review changes before merging.
+1. Create a feature branch from `main`.
+2. Make the required changes.
+3. Commit the changes with a meaningful commit message.
+4. Open a pull request.
+5. Review the changes.
+6. Merge the pull request into `main`.
+
+### Why Use Pull Requests?
+
+Pull requests help developers review code, discuss changes, identify mistakes, and maintain code quality before merging changes into the main branch.
