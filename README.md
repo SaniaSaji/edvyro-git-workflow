@@ -24,7 +24,8 @@ Feature branches allow developers to work on separate updates without directly m
 ### Why Use Pull Requests?
 
 Pull requests help developers review code, discuss changes, identify mistakes, and maintain code quality before merging changes into the main branch.
+## Project Status
 
 ## Project Status
 
-This project is actively maintained and updated.
+This project is actively maintained and is currently under development and learning.
