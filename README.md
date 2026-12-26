@@ -29,3 +29,32 @@ Pull requests help developers review code, discuss changes, identify mistakes, a
 ## Project Status
 
 This project is actively maintained and is currently under development and learning.
+
+## Merge Conflict Demonstration
+
+An intentional merge conflict was created in this project to understand how Git handles conflicting changes.
+
+### How the Conflict Was Created
+
+1. Created two branches: `conflict-branch-one` and `conflict-branch-two`, both from `main`.
+2. Modified the same `Project Status` section in both branches with different content.
+3. Merged `conflict-branch-one` into `main`.
+4. Opened a pull request from `conflict-branch-two` into `main`.
+5. GitHub detected a merge conflict in `README.md`.
+
+### How the Conflict Was Resolved
+
+1. Opened the conflict resolution editor.
+2. Reviewed the different versions of the Project Status section.
+3. Combined the changes into one meaningful statement.
+4. Removed the Git conflict markers.
+5. Marked the file as resolved and committed the resolution.
+6. Successfully merged the pull request into `main`.
+
+### Final Resolution
+
+The final project status is:
+
+"This project is actively maintained and is currently under development and learning."
+
+This exercise helped demonstrate why conflict resolution is important when multiple branches modify the same file.
